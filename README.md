@@ -3,6 +3,15 @@
 A modular, quantitative Indian stock market analysis engine (**Nifty 50**, **Bank Nifty**, **Sensex**) that combines textbook **Steve Nison Japanese candlestick patterns** with institutional **Option Chain OI Walls**, **VWAP/RSI exhaustion filters**, and a **Multi-Timeframe (5m / 15m / 1h) Confluence Matrix** to filter out low-probability retail traps.
 
 ---
+## Dashboard Previews
+<img width="1880" height="837" alt="sensex" src="https://github.com/user-attachments/assets/329157a9-d3b1-4602-9a87-83c1b0612c46" />
+
+
+<img width="1883" height="844" alt="banknifty" src="https://github.com/user-attachments/assets/cf9a5ef9-8aa6-46ab-8d9e-cfbc197cec75" />
+
+
+<img width="1873" height="854" alt="nifty50" src="https://github.com/user-attachments/assets/b2bd3391-edad-4152-80d3-fd0e16c38ed0" />
+
 
 ## Key Features
 
